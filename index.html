@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Call Link Prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Join a call from a link, no install, no account</h1>
+    <p class="by">Concept prototype for Keet by Marco Bottaro · not affiliated with Holepunch or Tether</p>
+  </div>
+  <p id="narration" class="narration"></p>
+</header>
+
+<main class="stage">
+  <section class="device">
+    <p class="device-label">Sasha · Keet app</p>
+    <div class="phone"><div id="host" class="screen"></div></div>
+  </section>
+  <section class="device">
+    <p class="device-label">Mia · no Keet, phone browser</p>
+    <div class="phone"><div id="guest" class="screen"></div></div>
+  </section>
+
+  <aside class="panel">
+    <h2>Network</h2>
+    <p class="hint">Change Mia's network to see what the call does.</p>
+    <label class="row"><input type="checkbox" id="direct" checked> Direct connection possible</label>
+    <p class="hint">Off: Mia's mobile carrier blocks direct connections, so the call goes through a blind relay.</p>
+    <div class="seg" role="group" aria-label="Signal quality">
+      <button data-net="good" class="on">Good</button>
+      <button data-net="poor">Poor</button>
+      <button data-net="bad">Very poor</button>
+    </div>
+    <p id="path" class="path"></p>
+    <div class="steps" id="steps"></div>
+    <button id="reset" class="ghost">Start over</button>
+  </aside>
+</main>
+<script src="screens.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

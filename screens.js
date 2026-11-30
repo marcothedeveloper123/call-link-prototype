@@ -32,10 +32,19 @@ const Host = {
       <p><b>Call link</b></p><div class="link">${LINK}</div>
       <p class="note">Anyone with this link can join this call only, from a browser, without installing Keet or making an account. You can revoke it at any time.</p>
     </div></div>
-    <div class="foot"><button class="secondary" data-go="call">Cancel</button><button class="primary" data-go="message">Send to Mia</button></div>`,
+    <div class="foot"><button class="secondary" data-go="call">Cancel</button><button class="primary" data-go="sharesheet">Share link</button></div>`,
+  sharesheet: () => `${bar('Keet')}<div class="title">Invite to this call</div>
+    <div class="body"><div class="sheet"><div class="link">${LINK}</div></div>
+    <div class="sheet"><p><b>Share with</b></p>
+      <p class="note">Mia isn't on Keet, so the link goes through an app she already has.</p>
+      <div class="foot" style="padding:8px 0 0;flex-direction:column;gap:8px">
+        <button class="primary" data-go="message">Messages · Mia</button>
+        <button class="secondary">Mail</button>
+        <button class="secondary">Copy link</button>
+      </div></div></div>`,
   waiting: () => `${bar('Keet')}<div class="title">Family · call</div>
     <div class="body"><div class="tiles">${tile('Sasha', C.sasha, 'live', 'You')}${tile('Grandma', C.gran)}</div>
-    <div class="toast">Link sent to Mia. She can join from her browser.</div></div>`,
+    <div class="toast">Link sent to Mia by text message. She can open it in her browser.</div></div>`,
   incall: (s) => `${bar('Keet')}<div class="title">Family · call</div>
     <div class="body">${callBanner(s, true)}<div class="tiles">${tile('Sasha', C.sasha, 'live', 'You')}${tile('Grandma', C.gran)}
     ${tile('Mia', C.mia, videoClass(s), 'Mia · guest')}</div>

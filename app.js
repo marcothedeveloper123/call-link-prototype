@@ -1,7 +1,7 @@
 // State and flow for the call-link prototype. Screens live in screens.js.
 const STEPS = [
   { id: 'call', host: 'call', guest: 'idle', label: 'Sasha is in a Keet call',
-    say: 'Sasha is on a Keet call with Dan. Mia, who has never installed Keet, should join.' },
+    say: 'Sasha, in Russia, is on a Keet call with Grandma. Mia, a cousin abroad who has never installed Keet, should join.' },
   { id: 'share', host: 'share', guest: 'idle', label: 'Sasha makes a call link',
     say: 'Sasha makes a link for this call only. Anyone with it can join from a browser, and she can revoke it.' },
   { id: 'message', host: 'waiting', guest: 'message', label: 'Mia gets the link',
@@ -11,7 +11,7 @@ const STEPS = [
   { id: 'permission', host: 'waiting', guest: 'permission', label: 'Mia allows camera and mic',
     say: 'Her browser asks for camera and microphone, as any web call does.' },
   { id: 'connecting', host: 'waiting', guest: 'connecting', label: 'The call connects',
-    say: 'The browser connects to Sasha and Dan device to device. An introducer only passes addresses and drops out.' },
+    say: 'The browser connects to Sasha and Grandma device to device. An introducer only passes addresses and drops out.' },
   { id: 'incall', host: 'incall', guest: 'incall', label: 'Mia is in the call',
     say: 'Mia is in the call. Try the network panel: block direct connections, or make the signal poor.' },
   { id: 'after', host: 'after', guest: 'after', label: 'Mia leaves, Keet is offered',
